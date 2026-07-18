@@ -1,0 +1,37 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ---- Virtual env ----
+football_venv/
+venv/
+.venv/
+
+# ---- Model weights (auto-downloaded by Ultralytics on first run) ----
+*.pt
+*.onnx
+*.engine
+
+# ---- Generated artifacts / outputs ----
+output/
+output_*/
+demo_output/
+output_cli/
+output_real/
+real_test/
+tests/sample_match.mp4
+tests/sample_match_gt.json
+tests/__pycache__/
+src/fas/__pycache__/
+
+# ---- Streamlit ----
+.streamlit/secrets.toml
+
+# ---- Misc ----
+.DS_Store
+Thumbs.db
+*.log
